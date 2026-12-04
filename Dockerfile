@@ -11,7 +11,6 @@ LABEL maintainer="thelamer"
 
 # title
 ENV TITLE="VS Code" \
-    NO_GAMEPAD=true \
     PIXELFLUX_WAYLAND=true
 
 RUN \
