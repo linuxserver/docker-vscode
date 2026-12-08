@@ -6,7 +6,7 @@ NAME                                        VERSION                             
 @vscode/copilot-typescript-server-plugin    1.0.0                                 npm                     
 @vscode/fs-copyfile                         2.0.0                                 npm                     
 @vscode/sandbox-runtime                     0.0.1                                 npm                     
-Code                                        1.149.0                               npm                     
+Code                                        1.149.1                               npm                     
 Microsoft.PowerShell.PSReadLine             2.4.3                                 dotnet                  
 Microsoft.PowerShell.PSReadLine.Polyfiller  1.0.0.0                               dotnet  (+1 duplicate)  
 Microsoft.PowerShell.Pager                  1.0.0.0                               dotnet                  
@@ -36,7 +36,7 @@ chromium                                    156.0.8078.129-1~deb13u1            
 chromium-common                             156.0.8078.129-1~deb13u1              deb                     
 chromium-l10n                               156.0.8078.129-1~deb13u1              deb                     
 clojure                                     10.0.0                                npm                     
-code                                        1.149.0-1796167719                    deb                     
+code                                        1.149.1-1796404682                    deb                     
 coffeescript                                10.0.0                                npm                     
 commander                                   12.1.0                                npm                     
 configuration-editing                       10.0.0                                npm                     
